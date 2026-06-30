@@ -1,0 +1,16 @@
+server:
+  port: 8181
+
+spring:
+  application:
+    name: api-gateway
+
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5432/postgres
+    username: postgres
+    password: "0508"
+
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
